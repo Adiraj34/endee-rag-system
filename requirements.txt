@@ -1,0 +1,19 @@
+# ENDEE RAG System - Python Dependencies
+
+# Core dependencies
+numpy>=1.26.0
+sentence-transformers>=2.2.2
+PyPDF2>=3.0.1
+
+# Endee client
+requests>=2.31.0
+msgpack>=1.0.0
+
+# Web interface
+streamlit>=1.28.0
+
+# Optional: OpenAI integration
+openai>=1.0.0
+
+# Utilities
+python-dotenv>=1.0.0
